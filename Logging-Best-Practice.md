@@ -1,5 +1,5 @@
 # Index
-1. [[Log Levels | #log-levels]]
+1. [[Log Levels | log-levels]]
 
 The Purpose of Logging
 Logging is an important function of any software and for Vpon, benefits the following groups of people in the manners described:
