@@ -7,10 +7,10 @@
   1.5 [TRACE](#trace)  
 2. [Use parameterized logging](#use-parameterized-logging)
 3. [Provide useful event context](#provide-useful-event-context)
-4. [Responsibility of Roles](#responsibility-of-roles)
-  4.1 
-  4.2 
-  4.3
+4. [Responsibility of Roles](#responsibility-of-roles)  
+  4.1 [R&D](#rd)  
+  4.2 [QA](#qa)  
+  4.3 [OP/Devop](#opdevop)  
 
 The Purpose of Logging
 Logging is an important function of any software and for Vpon, benefits the following groups of people in the manners described:
