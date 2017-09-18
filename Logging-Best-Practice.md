@@ -11,7 +11,7 @@
   4.1 [R&D](#rd)  
   4.2 [QA](#qa)  
   4.3 [OP/Devop](#opdevop)  
-
+5. [Message template](#Message-template)
 The Purpose of Logging
 Logging is an important function of any software and for Vpon, benefits the following groups of people in the manners described:
 
@@ -206,8 +206,21 @@ try {
 * Report missing logs
 * Report missing log context
 
+## Message template
+```
+[DEBUG] - 2017-09-12-15:53:17.228Z - DF_Inst_01 - c.d.dataforwarding.input.controllers.InputRecordController - 1171aae3-37b6-4e4d-b99b-6cb934b5d99c - New request with params Map(apiKey -> ee71aae3-37b6-4e4d-b99b-6cb934b5d000, profile -> e0b5b, data -> test.com, country -> YA)
+```
+### Headers:
+1. Level
+2. Timestamp (ISO8601 )
+3. Application Node: 
+4. Controller: 
+5. Message ID:  
+6. Message: 
+
 ***
 
 ## Resources
 * [Play framework logging](https://www.playframework.com/documentation/2.6.x/ScalaLogging)
 * [Vpon Logging Best Practice ](https://github.com/vpon/logging-best-practice)
+* [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
