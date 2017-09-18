@@ -12,6 +12,7 @@
   4.2 [QA](#qa)  
   4.3 [OP/Devop](#opdevop)  
 5. [Message template](#message-template)  
+[Resources](#resources)
 
 The Purpose of Logging
 Logging is an important function of any software and for Vpon, benefits the following groups of people in the manners described:
@@ -225,3 +226,7 @@ try {
 * [Play framework logging](https://www.playframework.com/documentation/2.6.x/ScalaLogging)
 * [Vpon Logging Best Practice ](https://github.com/vpon/logging-best-practice)
 * [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+* [Effective logging practices ease enterprise development](https://geekdetected.files.wordpress.com/2013/12/effective-logging-practices-ease-enterprise-development.pdf)
+* [Structuring Your Log Data](https://docs.logentries.com/v1.0/docs/best-practices-logs/)
+* [Архитектура логирования](https://habrahabr.ru/post/135242/)
+* [Microservice logging](http://howtocookmicroservices.com/logging/)
