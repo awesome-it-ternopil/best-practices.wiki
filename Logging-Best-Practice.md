@@ -11,7 +11,9 @@
   4.1 [R&D](#rd)  
   4.2 [QA](#qa)  
   4.3 [OP/Devop](#opdevop)  
-5. [Message template](#message-template)  
+5. [Configuration](#configuration)  
+  5.1 [Message template](#message-template)  
+  5.2 [Automatically reload configuration](#automatically-reload-configuration)  
 [Resources](#resources)
 
 The Purpose of Logging
@@ -65,7 +67,7 @@ Using dynamically-constructed message strings constributes to major overhead as 
 Another issue with dynamically-constructed message strings is that they cannot be easily extracted by static source code analysis -- a process critical for creating message catalogue of a particular software release, which in turn is needed for things like support knowledge bases, internationalization, etc.
 
 While the former concern is addressed by Logger classes exposing methods like LOG.isDebugEnabled(), the second concern can only be alleviated by using explicit String literals when calling the Logger methods. The correct way to address both concerns is to use parameterized logging as described at http://www.slf4j.org/faq.html#logging_performance. The basic pattern to follow is this:
-```
+```scala
 // GOOD: string literal, no dynamic objects
 LOG.debug("Method called with arg {}", arg);
 
@@ -78,7 +80,7 @@ if (LOG.isDebugEnabled()) {
 }
 ```
 There is one thing that needs to be noted in this style, which is that logging an exception is properly supported if you supply it as the last argumennt, but you have to MAKE SURE IT IS NOT HINTED TO IN THE MESSAGE STRING:
-```
+```scala
 // GOOD: note how there is no "{}" for ex
 try {
     doSomething(arg)
@@ -104,7 +106,7 @@ The other is the set of interfaces from java.lang.instrument package, which can 
 
 ## Provide useful event context
 Each logging call should provide useful context in which it occurred. This is not usually the case with a lot of Java-based software, notably even with some JVM implementations. Here are some typical anti-patterns which contribute to mitigated ability to diagnose problems when they happen:
-```
+```scala
 // VERY BAD:
 // - no context provided
 // - non-constant message string
@@ -166,7 +168,7 @@ The proper fix for these anti-patterns is to always provide key information in t
 * how badly it went wrong
 * in case we recover, shortly describe how (especially on WARN level)
 Here is some examples:
-```
+```scala
 // GOOD:
 // - string literal
 // - we explain what we tried to do
@@ -208,17 +210,33 @@ try {
 * Report missing logs
 * Report missing log context
 
-## Message template
+## Configuration
+### Message template
 ```
-[DEBUG] - 2017-09-12-15:53:17.228Z - DF_Inst_01 - c.d.dataforwarding.input.controllers.InputRecordController - 1171aae3-37b6-4e4d-b99b-6cb934b5d99c - New request with params Map(apiKey -> ee71aae3-37b6-4e4d-b99b-6cb934b5d000, profile -> e0b5b, data -> test.com, country -> YA)
+[DEBUG] - 2017-09-12-15:53:17.228+00:00 - DF_Inst_01 - c.d.dataforwarding.input.controllers.InputRecordController - Record:1171aae3-37b6-4e4d-b99b-6cb934b5d99c - New request with params Map(apiKey -> ee71aae3-37b6-4e4d-b99b-6cb934b5d000, profile -> e0b5b, data -> test.com, country -> YA)
 ```
-### Headers:
+Use [pattern configuration](https://logback.qos.ch/manual/layouts.html#ClassicPatternLayout) for setting correct message template. `msg` is `Message ID - Message`
+```xml
+<encoder>
+    <pattern>[%highlight(%-5level)] - %d{yyyy-MM-dd-HH:mm:ss.SSSXXX} - DF_Inst_01 - %logger{60} - %msg%n</pattern>
+</encoder>
+```
+#### Headers:
 1. Level
 2. Timestamp (ISO8601 )
 3. Application Node: 
 4. Controller: 
 5. Message ID:  
 6. Message: 
+
+### Automatically reload configuration
+Use automatically reload configuration files when they’re modified. You can enable this behavior by setting  `scan=true scanPeriod="1 minutes"` attributes:
+```xml
+<configuration scan="true" scanPeriod="1 minutes">
+...
+</configuration>
+```
+
 
 ***
 
