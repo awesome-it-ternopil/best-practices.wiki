@@ -1,5 +1,16 @@
 # Index
-1. [Log Levels](#log-levels)
+1. [Log Levels](#log-levels)  
+  1.1 [ERROR](#error)  
+  1.2 [WARN](#warn)  
+  1.3 [INFO](#info)  
+  1.4 [DEBUG](#debug)  
+  1.5 [TRACE](#trace)  
+2. [Use parameterized logging](#use-parameterized-logging)
+3. [Provide useful event context](#provide-useful-event-context)
+4. [Responsibility of Roles](#responsibility-of-roles)
+  4.1 
+  4.2 
+  4.3
 
 The Purpose of Logging
 Logging is an important function of any software and for Vpon, benefits the following groups of people in the manners described:
