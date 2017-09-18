@@ -7,4 +7,5 @@
 * [mfornos/awesome-microservices](https://github.com/mfornos/awesome-microservices)
 * [Container Orchestration Wars](https://www.slideshare.net/KarlIsenberg/container-orchestration-wars)
 * [fabric8 integrated development platform](https://fabric8.io/)
+* [Netflix OSS, Spring Cloud, or Kubernetes? How About All of Them!](http://blog.christianposta.com/microservices/netflix-oss-or-kubernetes-how-about-both/)
 
