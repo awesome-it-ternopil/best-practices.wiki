@@ -11,7 +11,8 @@
   4.1 [R&D](#rd)  
   4.2 [QA](#qa)  
   4.3 [OP/Devop](#opdevop)  
-5. [Message template](#Message-template)
+5. [Message template](#message-template)  
+
 The Purpose of Logging
 Logging is an important function of any software and for Vpon, benefits the following groups of people in the manners described:
 
