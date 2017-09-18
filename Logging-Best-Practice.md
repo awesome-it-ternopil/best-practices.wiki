@@ -223,7 +223,10 @@ try {
 ***
 
 ## Resources
+
+* [Logging Cheat Sheet](https://www.owasp.org/index.php/Logging_Cheat_Sheet) 
 * [Play framework logging](https://www.playframework.com/documentation/2.6.x/ScalaLogging)
+* [Logback: Automatically reloading configuration file upon modification](https://logback.qos.ch/manual/configuration.html#autoScan)
 * [Vpon Logging Best Practice ](https://github.com/vpon/logging-best-practice)
 * [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
 * [Effective logging practices ease enterprise development](https://geekdetected.files.wordpress.com/2013/12/effective-logging-practices-ease-enterprise-development.pdf)
