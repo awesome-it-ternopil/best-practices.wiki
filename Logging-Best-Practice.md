@@ -193,7 +193,7 @@ try {
 }
 ```
 ## Responsibility of Roles
-### RD
+### R&D
 * Construct correct logs
 * Review logs
 
