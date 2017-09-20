@@ -6,7 +6,7 @@ Do not follow advice blindly!
 2. [Syntactic Style](#syntactic)
 ## <a name='introduction'>Introduction</a>
 Sometimes absending of culture in development become the reason of crash. We try to create the rules to minimizy it, base on the open Scala guides, commonly used best practices, our expierence and preferences.
-Take for the base:
+Taken for the base:
 
 1. [Databricks Scala Guide](https://github.com/databricks/scala-style-guide)
 2. [Scala Best Practices](https://github.com/alexandru/scala-best-practices)
