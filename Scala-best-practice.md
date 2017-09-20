@@ -70,6 +70,6 @@ In general:
 
 If the length of a class consists of more than 500 lines, it must be refactored to different classes. If you have this case probably you also have a problem with your abstraction. Rethink your idea.
 
--A class should contain less than 500 lines of code.
+- A class should contain less than 500 lines of code.
 
 
