@@ -10,6 +10,7 @@ Taken for the base:
 
 1. [Databricks Scala Guide](https://github.com/databricks/scala-style-guide)
 2. [Scala Best Practices](https://github.com/alexandru/scala-best-practices)
+3. [Official Style Guide](https://docs.scala-lang.org/style/)
 ## <a name='syntactic'>Syntactic Style</a>
 * [Naming Convention](#naming)
 ### <a name='naming'>Naming Convention</a>
