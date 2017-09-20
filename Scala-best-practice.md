@@ -16,6 +16,7 @@ Taken for the base:
 * [Variable Naming Convention](#variable-naming)
 * [Rule of 30](#rule_of_30)
 * [Class length](#class_length)
+* [Spacing and Indentation](#indent)
 ### <a name='naming'>Naming Convention</a>
 
 We mostly follow Java's and Scala's standard naming conventions.
@@ -72,4 +73,89 @@ If the length of a class consists of more than 500 lines, it must be refactored 
 
 - A class should contain less than 500 lines of code.
 
+### <a name='indent'>Spacing and Indentation</a>
 
+
+
+- Put one space before and after operators, including the assignment operator.
+  ```scala
+  def add(int1: Int, int2: Int): Int = int1 + int2
+  ```
+
+- Put one space after commas.
+  ```scala
+  Seq("a", "b", "c") // do this
+
+  Seq("a","b","c") // don't omit spaces after commas
+  ```
+
+- Put one space after colons.
+  ```scala
+  // do this
+  def getConf(key: String, defaultValue: String): String = {
+    // some code
+  }
+
+  // don't put spaces before colons
+  def calculateHeaderPortionInBytes(count: Int) : Int = {
+    // some code
+  }
+
+  // don't omit spaces after colons
+  def multiply(int1:Int, int2:Int): Int = int1 * int2
+  ```
+
+- Use 2-space indentation in general.
+  ```scala
+  if (true) {
+    println("Wow!")
+  }
+  ```
+
+- For method declarations, use 4 space indentation for its parameters when they don't fit in a single line. Return types can be either on the same line as the last parameter or put to next line with 2 space indent.
+  ```scala
+  def newAPIHadoopFile[K, V, F <: NewInputFormat[K, V]](
+      path: String,
+      fClass: Class[F],
+      kClass: Class[K],
+      vClass: Class[V],
+      conf: Configuration = hadoopConfiguration): RDD[(K, V)] = {
+    // method body
+  }
+
+  def newAPIHadoopFile[K, V, F <: NewInputFormat[K, V]](
+      path: String,
+      fClass: Class[F],
+      kClass: Class[K],
+      vClass: Class[V],
+      conf: Configuration = hadoopConfiguration)
+    : RDD[(K, V)] = {
+    // method body
+  }
+  ```
+
+- For classes whose header doesn't fit in a single line, put the extension on the next line with 2 space indent, and add a blank line after the class header.
+  ```scala
+  class Foo(
+      val param1: String,  // 4 space indent for parameters
+      val param2: String,
+      val param3: Array[Byte])
+    extends FooInterface  // 2 space indent here
+    with Logging {
+
+    def firstMethod(): Unit = { ... }  // blank line above
+  }
+  ```
+
+- Do NOT use vertical alignment. They draw attention to the wrong parts of the code and make the aligned code harder to change in the future.
+  ```scala
+  // Don't align vertically
+  val plus     = "+"
+  val minus    = "-"
+  val multiply = "*"
+
+  // Do the following
+  val plus = "+"
+  val minus = "-"
+  val multiply = "*"
+  ```
