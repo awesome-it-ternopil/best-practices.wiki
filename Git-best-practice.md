@@ -14,7 +14,7 @@ Test it thoroughly to make sure it really is completed and has no side effects (
 ## Write Good Commit Messages
 Begin your message with a short summary of your changes (up to 50 characters as a guideline). Separate it from the following body by including a blank line. The body of your message should provide detailed answers to the following questions: – What was the motivation for the change? – How does it differ from the previous implementation? 
 
-Example 1
+### Example 1
 `commit 3114a97ba188895daff4a3d337b2c73855d4632d`
   `Author: [removed]`
   `Date:   Mon Jun 11 17:16:10 2012 +0100`
