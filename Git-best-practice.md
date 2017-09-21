@@ -32,7 +32,7 @@ Begin your message with a short summary of your changes (up to 50 characters as 
   `Date:   Fri Jun 1 01:44:02 2012 +0000`
 
 
-    `Refactor libvirt create calls`
+    Refactor libvirt create calls
 
 
      `- Minimize duplicated code for create`
