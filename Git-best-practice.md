@@ -24,7 +24,9 @@ Begin your message with a short summary of your changes (up to 50 characters as 
     `Update default policies for KVM guest PIT & RTC timers`
 
   `commit 573ada525b8a7384398a8d7d5f094f343555df56`
+
   `Author: [removed]`
+
   `Date:   Tue May 1 17:09:32 2012 +0100`
 
     `Add support for configuring libvirt VM clock and timers`
