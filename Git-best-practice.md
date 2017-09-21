@@ -17,8 +17,11 @@ Begin your message with a short summary of your changes (up to 50 characters as 
 ### Example 1  (no description, only summary)
 
 commit 3114a97ba188895daff4a3d337b2c73855d4632d
+
  Author: [removed]
+
   Date:   Mon Jun 11 17:16:10 2012 +0100
+
     Update default policies for KVM guest PIT & RTC timers
 
 
