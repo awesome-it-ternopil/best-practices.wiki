@@ -91,7 +91,7 @@ We work with next branches:
 - features branches
 - develop
 - master
-We have some rules in working with them:
+### We have some rules in working with them:
 1. Branch out from develop
 2. Never push into develop or master branch. Make a Merge Request.
 3. Update your local develop branch and do an interactive rebase before pushing your feature and making a Merge Request.
