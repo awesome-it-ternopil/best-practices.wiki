@@ -5,6 +5,11 @@
 3. [Merge requests](#Merge)
 4. [Branch in the projects](#Branch)
 
+## Start working with Git
+To start working with Git, first of all, you must [download it](https://git-scm.com/downloads) and [install](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+After that, generate SSH key (here is an instruction how to do that https://docs.gitlab.com/ce/ssh/README.html).
+Then, you must add your username and email to git global config https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
+
 ## Basic Rules of Committing
 ### Commit often
 Committing often keeps your commits small and, again, helps you commit only related changes. Moreover, it allows you to share your code more frequently with others. That way it‘s easier for everyone to integrate changes regularly and avoid having merge conflicts. Having few large commits and sharing them rarely, in contrast, makes it hard to solve conflicts.
@@ -73,3 +78,9 @@ __Example 3__ (description as plain text)
 
     The ArchFilter is not turned on by default.
 ```
+Sources:
+1. https://github.com/trein/dev-best-practices/wiki/Git-Commit-Best-Practices
+2. https://about.gitlab.com/2014/09/29/gitlab-flow/
+## Merge request
+Merge requests are useful to integrate separate changes that you've made to a project, on different branches.
+
