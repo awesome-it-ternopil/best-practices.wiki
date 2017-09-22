@@ -64,8 +64,8 @@ We mostly follow Java's and Scala's standard naming conventions.
 
 - Variables should be named in camelCase style and should have self-evident names.
   ```scala
-  val serverPort = 1000
-  val clientPort = 2000
+  val serverPort = ServerPort(value)
+  val clientPort = ClientPort(value)
   ```
 
 - It is OK to use one-character variable names in small, localized scope. For example, "i" is commonly used as the loop index for a small loop body (e.g. 10 lines of code). However, do NOT use "l" (as in Larry) as the identifier, because it is difficult to differentiate "l" from "1", "|", and "I".
@@ -87,20 +87,18 @@ If the length of a class consists of more than 500 lines, it must be refactored 
 
 ### <a name='method-naming-conventions'>Method naming convention</a>
 
-
-
 For methods, which return:
-- list of elements (`XorTF[Seq[X]] / Alt[Seq[X]]`) - `listXXXX(..)` 
+- list of elements `Effect[Seq[X]]` or Future[Seq[X]]` - `listElemnts(..)` 
   ```scala
-  def listApples(..): XorTF[Seq[T]] = ???
+  def listApples(..): Effect[Seq[T]] = ???
   ```
-- one element (`XorTF[X] / Alt[X]`) - `getXXXX(..)`
+- one element `Effect[X]` or `Future[X]` - `getElement(..)`
   ```scala
-  def getApple(..): XorTF[T] = ???
+  def getApple(..): Effect[T] = ???
   ```
-- one optional element (`XorTF[Option[X]] / Alt[Option[X]]`) - `findApple(..)`
+- one optional element `XorTF[Option[X]` or `Alt[Option[X]]` - `findElement(..)`
   ```scala
-  def findApple(..): XorTF[Option[T]] = ???
+  def findApple(..): Effect[Option[T]] = ???
   ```
 ### <a name='indent'>Spacing and Indentation</a>
 
@@ -197,7 +195,7 @@ For methods, which return:
   - Within method bodies, as needed to create logical groupings of statements.
   - Optionally before the first member or after the last member of the class (neither encouraged nor discouraged).
 - Use one or two blank line(s) to separate class definitions.
-- Excessive number of blank lines is discouraged.
+- The excessive number of blank lines is discouraged.
 
 
 ### <a name='parentheses'>Parentheses</a>
@@ -230,7 +228,7 @@ For methods, which return:
 
 ### <a name='curly'>Curly Braces</a>
 
-Put curly braces even around one-line conditional or loop statements. The only exception is if you are using if/else as an one-line ternary operator that is also side-effect free.
+Put curly braces even around one-line conditional or loop statements. The only exception is if you are using if/else as a one-line ternary operator that is also side-effect free.
 ```scala
 // Correct:
 if (true) {
