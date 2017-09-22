@@ -3,14 +3,14 @@
 1. [Start working with Git](#git)
 2. [Commit best practice](#Commit)
 3. [Merge requests](#Merge)
-4. [Branch in the projects](#Branch)
+4. [Branches in the projects](#Branch)
 
-## Start working with Git
+## <a name='git'>Start working with Git</a>
 To start working with Git, first of all, you must [download it](https://git-scm.com/downloads) and [install](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 After that, generate SSH key (here is an instruction how to do that https://docs.gitlab.com/ce/ssh/README.html).
 Then, you must add your username and email to git global config https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
 
-## Basic Rules of Committing
+## <a name='Commit'>Basic Rules of Committing</a>
 ### Commit often
 Committing often keeps your commits small and, again, helps you commit only related changes. Moreover, it allows you to share your code more frequently with others. That way it‘s easier for everyone to integrate changes regularly and avoid having merge conflicts. Having few large commits and sharing them rarely, in contrast, makes it hard to solve conflicts.
 ### Don't commit half-done work
@@ -81,6 +81,19 @@ __Example 3__ (description as plain text)
 Sources:
 1. https://github.com/trein/dev-best-practices/wiki/Git-Commit-Best-Practices
 2. https://about.gitlab.com/2014/09/29/gitlab-flow/
-## Merge request
+## <a name='Merge'>Merge request</a>
 Merge requests are useful to integrate separate changes that you've made to a project, on different branches.
-
+Instruction how to create a merge request 
+https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html
+We use Merge request for team members can review the code and help with the resolving conflicts. 
+## <a name='Branch'>Branches in the projects</a>
+We work with next branches:
+- features branches
+- develop
+- master
+We have some rules in working with branches:
+1. Branch out from develop
+2. Never push into develop or master branch. Make a Merge Request.
+3. Update your local develop branch and do an interactive rebase before pushing your feature and making a Merge Request.
+4. Delete local and remote feature branches after merging.
+5. Before making a Merge Request, make sure your feature branch builds successfully and passes all tests (including code style checks).
