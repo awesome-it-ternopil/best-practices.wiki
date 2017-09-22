@@ -14,6 +14,7 @@ Taken for the base:
 ## <a name='syntactic'>Syntactic Style</a>
 * [Naming Convention](#naming)
 * [Variable Naming Convention](#variable-naming)
+* [Method Naming Convention](#method-naming-conventions)
 * [Rule of 30](#rule_of_30)
 * [Class length](#class_length)
 * [Spacing and Indentation](#indent)
@@ -27,6 +28,7 @@ Taken for the base:
 * [Pattern Matching](#pattern-matching)
 * [Infix Methods](#infix)
 * [Anonymous Methods](#anonymous)
+* [API conventions](#api-conventions)
 ### <a name='naming'>Naming Convention</a>
 
 We mostly follow Java's and Scala's standard naming conventions.
@@ -83,6 +85,23 @@ If the length of a class consists of more than 500 lines, it must be refactored 
 
 - A class should contain less than 500 lines of code.
 
+### <a name='method-naming-conventions'>Method naming convention</a>
+
+
+
+For methods, which return:
+- list of elements (`XorTF[Seq[X]] / Alt[Seq[X]]`) - `listXXXX(..)` 
+  ```scala
+  def listApples(..): XorTF[Seq[T]] = ???
+  ```
+- one element (`XorTF[X] / Alt[X]`) - `getXXXX(..)`
+  ```scala
+  def getApple(..): XorTF[T] = ???
+  ```
+- one optional element (`XorTF[Option[X]] / Alt[Option[X]]`) - `findApple(..)`
+  ```scala
+  def findApple(..): XorTF[Option[T]] = ???
+  ```
 ### <a name='indent'>Spacing and Indentation</a>
 
 
@@ -406,3 +425,11 @@ list.map { item => {
 // Wrong
 list.map({ item => ... })
 ```
+
+### <a name='api-conventions'>API conventions</a>
+**Path-params namings for selection and search:**
+* For sorting use next params: `orderBy` and `orderDir` (`asc`, `desc`, default - `asc`)
+* For search by date range use `from` / `till`
+* For simple string search use param `search`
+* For specifying the offset of search results: `offset` (0 - first element)
+* For specifying quantity of results: `limit`
