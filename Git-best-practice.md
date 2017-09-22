@@ -84,14 +84,14 @@ Sources:
 ## <a name='Merge'>Merge request</a>
 Merge requests are useful to integrate separate changes that you've made to a project, on different branches.
 Instruction how to create a merge request 
-https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html
+https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html. 
 We use Merge request for team members can review the code and help with the resolving conflicts. 
 ## <a name='Branch'>Branches in the projects</a>
 We work with next branches:
 - features branches
 - develop
 - master
-We have some rules in working with branches:
+We have some rules in working with them:
 1. Branch out from develop
 2. Never push into develop or master branch. Make a Merge Request.
 3. Update your local develop branch and do an interactive rebase before pushing your feature and making a Merge Request.
