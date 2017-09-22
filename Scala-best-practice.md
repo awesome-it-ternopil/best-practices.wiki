@@ -88,15 +88,15 @@ If the length of a class consists of more than 500 lines, it must be refactored 
 ### <a name='method-naming-conventions'>Method naming convention</a>
 
 For methods, which return:
-- list of elements `Effect[Seq[X]]` or Future[Seq[X]]` - `listElemnts(..)` 
+- list of elements ```Effect[Seq[X]]``` or ```Future[Seq[X]]``` - ```listElemnts(..)``` 
   ```scala
   def listApples(..): Effect[Seq[T]] = ???
   ```
-- one element `Effect[X]` or `Future[X]` - `getElement(..)`
+- one element ```Effect[X]``` or ```Future[X]``` - ```getElement(..)```
   ```scala
   def getApple(..): Effect[T] = ???
   ```
-- one optional element `XorTF[Option[X]` or `Alt[Option[X]]` - `findElement(..)`
+- one optional element ```Effect[Option[X]``` or ```Future[Option[X]]``` - ```findElement(..)```
   ```scala
   def findApple(..): Effect[Option[T]] = ???
   ```
