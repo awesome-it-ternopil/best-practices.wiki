@@ -14,6 +14,7 @@
 5. [Configuration](#configuration)  
   5.1 [Message template](#message-template)  
   5.2 [Automatically reload configuration](#automatically-reload-configuration)  
+  5.3 [Error log file](#error-log-file)  
 [Resources](#resources)
 
 The Purpose of Logging
@@ -236,7 +237,53 @@ Use automatically reload configuration files when they’re modified. You can en
 ...
 </configuration>
 ```
+### Error log file
 
+Length of error log messages in main log file can be reduced to single line and message with full stacktrace can be written to separated file. Configuration:
+- add [appender](https://logback.qos.ch/manual/appenders.html#whatIsAnAppender) `ERRORFILE`:
+```xml
+<appender name="ERRORFILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+    ...
+</appender>
+```
+- set file name to appender `ERRORFILE`
+```xml
+<file>${application.home:-.}/logs/application-errors.log</file>
+```
+
+- add [filter by log level](https://logback.qos.ch/manual/filters.html#levelFilter) to appender `ERRORFILE`
+```xml
+<filter class="ch.qos.logback.classic.filter.LevelFilter">
+    <level>ERROR</level>
+    <onMatch>ACCEPT</onMatch>
+    <onMismatch>DENY</onMismatch>
+</filter>
+```
+- add appender to logger
+```xml
+<appender name="asyncErrorFile" class="ch.qos.logback.classic.AsyncAppender">
+    <appender-ref ref="ERRORFILE"/>
+</appender>
+
+<logger name="com.datastax.driver" level="warn">
+    <appender-ref ref="asyncStdout"/>
+    <appender-ref ref="asyncFile"/>
+    <appender-ref ref="asyncErrorFile"/>
+</logger>
+```
+- hide stacktrace of exception in main log file (add param ` %throwable{0}` to message pattern):
+```xml
+<appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+    <file>${application.home:-.}/logs/application.log</file>
+    <encoder>
+        <pattern>[%highlight(%-5level)] - %date{ISO8601} - ds-datafowarding - %logger{60} - %msg %throwable{0} %n</pattern>
+    </encoder>
+</appender>
+
+<appender name="asyncFile" class="ch.qos.logback.classic.AsyncAppender">
+    <appender-ref ref="FILE"/>
+</appender>
+```
 
 ***
 
