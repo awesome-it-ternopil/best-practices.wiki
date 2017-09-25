@@ -240,10 +240,12 @@ Use automatically reload configuration files when they’re modified. You can en
 ### Error log file
 
 Length of error log messages in main log file can be reduced to single line and message with full stacktrace can be written to separated file. Configuration:
-- add [appender](https://logback.qos.ch/manual/appenders.html#whatIsAnAppender) `ERRORFILE`:
+- add [appender](https://logback.qos.ch/manual/appenders.html#whatIsAnAppender) `ERRORFILE` (message patter contains parameter [`%throwable{full}`](https://logback.qos.ch/manual/layouts.html#ex)) :
 ```xml
 <appender name="ERRORFILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
-    ...
+    <encoder>
+        <pattern>[%highlight(%-5level)] - %date{ISO8601} - ds-datafowarding - %logger{60} - %msg %throwable{full} %n</pattern>
+    </encoder>
 </appender>
 ```
 - set file name to appender `ERRORFILE`
@@ -271,7 +273,7 @@ Length of error log messages in main log file can be reduced to single line and 
     <appender-ref ref="asyncErrorFile"/>
 </logger>
 ```
-- hide stacktrace of exception in main log file (add param ` %throwable{0}` to message pattern):
+- hide stacktrace of exception in main log file (add parameter [`%throwable{0}`](https://logback.qos.ch/manual/layouts.html#ex) to message pattern):
 ```xml
 <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
     <file>${application.home:-.}/logs/application.log</file>
