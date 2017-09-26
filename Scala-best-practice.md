@@ -30,6 +30,55 @@ Taken for the base:
 * [Infix Methods](#infix)
 * [Anonymous Methods](#anonymous)
 * [API conventions](#api-conventions)
+
+## <a name='lang'>Scala Language Features</a>
+* [Case Classes and Immutability](#case_class_immutability)
+* [apply Method](#apply_method)
+* [override Modifier](#override_modifier)
+* [Destructuring Binds](#destruct_bind)
+* [Call by Name](#call_by_name)
+* [Multiple Parameter Lists](#multi-param-list)
+* [Symbolic Methods (Operator Overloading)](#symbolic_methods)
+* [Type Inference](#type_inference)
+* [Return Statements](#return)
+* [Recursion and Tail Recursion](#recursion)
+* [Implicits](#implicits)
+* [Exception Handling (Try vs try)](#exception)
+* [Options](#option)
+* [Monadic Chaining](#chaining)
+
+## <a name='concurrency'>Concurrency</a>
+* [Scala concurrent.Map](#concurrency-scala-collection)
+* [Explicit Synchronization vs Concurrent Collections](#concurrency-sync-vs-map)
+* [Explicit Synchronization vs Atomic Variables vs @volatile](#concurrency-sync-vs-atomic)
+* [Private Fields](#concurrency-private-this)
+* [Isolation](#concurrency-isolation)
+
+## <a name='perf'>Performance</a>
+* [Microbenchmarks](#perf-microbenchmarks)
+* [Traversal and zipWithIndex](#perf-whileloops)
+* [Option and null](#perf-option)
+* [Scala Collection Library](#perf-collection)
+* [private[this]](#perf-private)
+
+## <a name='java'>Java Interoperability</a>
+* [Java Features Missing from Scala](#java-missing-features)
+* [Traits and Abstract Classes](#java-traits)
+* [Type Aliases](#java-type-alias)
+* [Default Parameter Values](#java-default-param-values)
+* [Multiple Parameter Lists](#java-multi-param-list)
+* [Varargs](#java-varargs)
+* [Implicits](#java-implicits)
+* [Companion Objects, Static Methods and Fields](#java-companion-object)
+
+## <a name='testing'>Testing</a>
+* [Intercepting Exceptions](#testing-intercepting)
+
+## <a name='misc'>Miscellaneous</a>
+* [Prefer nanoTime over currentTimeMillis](#misc_currentTimeMillis_vs_nanoTime)
+* [Prefer URI over URL](#misc_uri_url)
+* [Prefer existing well-tested methods over reinventing the wheel](#misc_well_tested_method)
+
 ### <a name='naming'>Naming Convention</a>
 
 We mostly follow Java's and Scala's standard naming conventions.
