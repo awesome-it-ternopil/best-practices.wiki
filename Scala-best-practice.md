@@ -4,7 +4,7 @@ Do not follow advice blindly!
 ## <a name='TOC'>Contents</a>
 1. [Introduction](#introduction)
 2. [Syntactic Style](#syntactic)
-3. [Scala Language Features](#features)
+3. [Scala Language Features](#lang)
 ## <a name='introduction'>Introduction</a>
 Sometimes absending of culture in development become the reason of crash. We try to create the rules to minimizy it, base on the open Scala guides, commonly used best practices, our expierence and preferences.
 Taken for the base:
