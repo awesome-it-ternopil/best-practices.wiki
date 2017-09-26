@@ -89,17 +89,23 @@ If the length of a class consists of more than 500 lines, it must be refactored 
 
 For methods, which return:
 - list of elements ```Effect[Seq[X]]``` or ```Future[Seq[X]]``` - ```listElemnts(..)``` 
+
   ```scala
   def listApples(..): Effect[Seq[T]] = ???
   ```
+
 - one element ```Effect[X]``` or ```Future[X]``` - ```getElement(..)```
+
   ```scala
   def getApple(..): Effect[T] = ???
   ```
+
 - one optional element ```Effect[Option[X]``` or ```Future[Option[X]]``` - ```findElement(..)```
+
   ```scala
   def findApple(..): Effect[Option[T]] = ???
   ```
+
 ### <a name='indent'>Spacing and Indentation</a>
 
 
