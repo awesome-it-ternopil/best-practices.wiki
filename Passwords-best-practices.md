@@ -1,6 +1,6 @@
 ## <a name='TOC'>Contents</a>
 1. [Introduction](#git)
-2. [HOW TO pick a password](#pick)
+2. [How to pick a password](#pick)
 3. [Merge requests](#Merge)
 4. [Branches in the projects](#Branch)
 
