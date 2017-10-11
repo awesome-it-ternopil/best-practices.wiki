@@ -8,9 +8,11 @@ After ensuring the presence of Java in your system, download the latest stable v
 `wget http://redrockdigimark.com/apachemirror//jmeter/binaries/apache-jmeter-3.3.tgz`
 
 Now, use the following command to extract the downloaded JMeter file. 
+
 `tar -xf apache-jmeter-3.3.tgz`
 
 Once it is downloaded, change its directory to apache-jmeter-3.3 > bin
+
 `cd apache-jmeter-3.3/bin/`
 
 ### Jmeter Client instructions
@@ -23,4 +25,5 @@ Once it is downloaded, change its directory to apache-jmeter-3.3 > bin
 **Running Jmeter(client side)**
 Go to jmeter/bin directory and run:
 `./jmeter -Djava.rmi.server.hostname={client's IP}`
-for example, if client machine has 10.20.10.104 IP
+for example, if client machine have 10.20.10.104 IP, for running jmeter you should follow this:
+`./jmeter -Djava.rmi.server.hostname={10.20.10.104}`
