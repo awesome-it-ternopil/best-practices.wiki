@@ -31,3 +31,22 @@ Go to jmeter/bin directory and run:
 For example, if client machine have 10.20.10.104 IP, for running jmeter you should follow this:
 
 `./jmeter -Djava.rmi.server.hostname=10.20.10.104`
+
+
+### Jmeter Server instructions
+
+**Settings before running**
+1. Open jmeter.server file in a text editor
+2. Add 
+`RMI_HOST_DEF=-Djava.rmi.server.hostname=10.20.10.80`
+
+after line:
+
+`#RMI_HOST_DEF=-Djava.rmi.server.hostname=xxx.xxx.xxx.xxx`
+
+
+**Running Jmeter(client side)**
+
+Go to jmeter/bin directory and run:
+
+`./jmeter-server `
