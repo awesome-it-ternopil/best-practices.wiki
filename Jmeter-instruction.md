@@ -65,7 +65,8 @@ Go to jmeter/bin directory and run:
 For getting data to load test, you can use file.
 File should be in jmeter-3.3/bin directory.
 On Jmeter UI setting, path to file as view follow:
-file:///home/vitalina_z/Downloads/Pasted%20image%20at%202017_10_11%2002_31%20PM.png
+Filename:{testForLoad.csv}
+
 
 Sources:
 1. https://stackoverflow.com/questions/14160241/jmeter-remote-run-and-csv-files
