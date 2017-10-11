@@ -59,3 +59,9 @@ after line:
 Go to jmeter/bin directory and run:
 
 `./jmeter-server `
+
+
+Sources:
+1. https://stackoverflow.com/questions/14160241/jmeter-remote-run-and-csv-files
+2. https://www.linuxhelp.com/how-to-install-apache-jmeter-in-ubuntu-16-04/
+3. http://jmeter.apache.org/usermanual/jmeter_distributed_testing_step_by_step.pdf
