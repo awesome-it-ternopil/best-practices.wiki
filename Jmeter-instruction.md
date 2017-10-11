@@ -1,4 +1,4 @@
-# Step by step installation Apache JMeter
+##  Step by step installation Apache JMeter
 ### Installing Java
 The installation of JMeter on Ubuntu requires prior installation of JAVA.  
  
@@ -23,7 +23,7 @@ Once it is downloaded, change its directory to apache-jmeter-3.3 > bin
 
 `cd apache-jmeter-3.3/bin/`
 
-### Jmeter Client instructions
+## Jmeter Client instructions
 
 **Settings before running**
 1. Open jmeter.properties file in a text editor
@@ -41,7 +41,7 @@ For example, if client machine have 10.20.10.104 IP, for running jmeter you shou
 `./jmeter -Djava.rmi.server.hostname=10.20.10.104`
 
 
-### Jmeter Server instructions
+## Jmeter Server instructions
 
 **Settings before running**
 1. Open jmeter.server file in a text editor
@@ -69,7 +69,7 @@ On Jmeter UI setting, path to file as view follow:
 Filename:testForLoad.csv
 
 
-Sources:
+**Sources:**
 1. https://stackoverflow.com/questions/14160241/jmeter-remote-run-and-csv-files
 2. https://www.linuxhelp.com/how-to-install-apache-jmeter-in-ubuntu-16-04/
 3. http://jmeter.apache.org/usermanual/jmeter_distributed_testing_step_by_step.pdf
