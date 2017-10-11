@@ -47,12 +47,15 @@ For example, if client machine have 10.20.10.104 IP, for running jmeter you shou
 1. Open jmeter.server file in a text editor
 2. Add 
 
-`RMI_HOST_DEF=-Djava.rmi.server.hostname=10.20.10.80`
+`RMI_HOST_DEF=-Djava.rmi.server.hostname={server's IP}`
 
 after line:
 
 `#RMI_HOST_DEF=-Djava.rmi.server.hostname=xxx.xxx.xxx.xxx`
 
+For example, if server have IP 10.20.10.80, you should use this:
+
+``MI_HOST_DEF=-Djava.rmi.server.hostname=10.20.10.80`
 
 **Running Jmeter(server side)**
 
