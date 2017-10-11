@@ -3,6 +3,14 @@
 The installation of JMeter on Ubuntu requires prior installation of JAVA.  
  
 ### Installing Apache JMeter.
+This short tutorial explains how to use multiple systems to perform stress testing. Before we start, there are a couple of things to check.
+
+* the firewalls on the systems are turned off or correct ports are opened.
+* all the clients are on the same subnet.
+* the server is in the same subnet, if 192.x.x.x or 10.x.x.x IP addresses are used. If the server doesn't use 192.xx or 10.xx IP address, there shouldn't be any problems.
+* Make sure JMeter can access the server.
+* Make sure you use the same version of JMeter and Java on all the systems. Mixing versions will not work correctly
+
 After ensuring the presence of Java in your system, download the latest stable version of Apache JMeter from Apache JMeter download page. 
 
 `wget http://redrockdigimark.com/apachemirror//jmeter/binaries/apache-jmeter-3.3.tgz`
