@@ -53,9 +53,9 @@ after line:
 
 `#RMI_HOST_DEF=-Djava.rmi.server.hostname=xxx.xxx.xxx.xxx`
 
-For example, if server have IP 10.20.10.80, you should use this:
+For example, if server have 10.20.10.80 IP, you should use this:
 
-``MI_HOST_DEF=-Djava.rmi.server.hostname=10.20.10.80`
+`RMI_HOST_DEF=-Djava.rmi.server.hostname=10.20.10.80`
 
 **Running Jmeter(server side)**
 
