@@ -65,7 +65,8 @@ Go to jmeter/bin directory and run:
 For getting data to load test, you can use file.
 File should be in jmeter-3.3/bin directory.
 On Jmeter UI setting, path to file as view follow:
-Filename:{testForLoad.csv}
+
+Filename:testForLoad.csv
 
 
 Sources:
