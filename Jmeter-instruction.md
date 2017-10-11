@@ -23,7 +23,11 @@ Once it is downloaded, change its directory to apache-jmeter-3.3 > bin
 3. Add the IP address. For example, if I have jmeter server running on 192.168.0.10, 11, 12 and 13 the entry would like like this: remote_hosts=192.168.0.10,192.168.0.11,192.168.0.12,192.168.0.13
 
 **Running Jmeter(client side)**
+
 Go to jmeter/bin directory and run:
+
 `./jmeter -Djava.rmi.server.hostname={client's IP}`
-for example, if client machine have 10.20.10.104 IP, for running jmeter you should follow this:
+
+For example, if client machine have 10.20.10.104 IP, for running jmeter you should follow this:
+
 `./jmeter -Djava.rmi.server.hostname={10.20.10.104}`
