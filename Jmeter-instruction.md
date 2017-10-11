@@ -45,7 +45,7 @@ after line:
 `#RMI_HOST_DEF=-Djava.rmi.server.hostname=xxx.xxx.xxx.xxx`
 
 
-**Running Jmeter(client side)**
+**Running Jmeter(server side)**
 
 Go to jmeter/bin directory and run:
 
