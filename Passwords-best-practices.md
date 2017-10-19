@@ -3,7 +3,7 @@
 2.
 3.
 4.
-## <a name='pick'>Understand What Password Polic</a>
+## <a name='pick'>Understand What Password Policies</a>
 First you need to walk before you run. Understanding what a password policy is the first step in being able to build a strong one. These are a set of rules covering how you design the combinations of words, numbers and/or symbols that grant access to an otherwise restricted online area. Passwords can protect your website, software programs and small business networks. They keep them safe from unauthorized entry from ex-employees, curious intruders and of course hackers.
 
 ### Create a strong password
