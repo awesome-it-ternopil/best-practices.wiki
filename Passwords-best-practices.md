@@ -50,8 +50,7 @@ There are several online third-party services that can help users safeguard sens
 
 
 
-
 Sources:
 1. https://smallbiztrends.com/2017/08/password-policy-best-practices.html
 2. https://www.theverge.com/2017/8/7/16107966/password-tips-bill-burr-regrets-advice-nits-cybersecurity
-3.
+3. http://pennstateit.psu.edu/legacy/be-safe/password-best-practices.html
