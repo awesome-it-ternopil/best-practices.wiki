@@ -219,7 +219,7 @@ try {
 Use [pattern configuration](https://logback.qos.ch/manual/layouts.html#ClassicPatternLayout) for setting correct message template. `msg` is `Message ID - Message`
 ```xml
 <encoder>
-    <pattern>[%highlight(%-5level)] - %d{yyyy-MM-dd-HH:mm:ss.SSSXXX} - DF_Inst_01 - %logger{60} - %msg%n</pattern>
+    <pattern>[%highlight(%-5level)] - %d{ISO8601} - DF_Inst_01 - %logger{60} - %msg%n</pattern>
 </encoder>
 ```
 #### Headers:
